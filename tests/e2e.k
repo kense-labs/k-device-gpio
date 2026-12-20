@@ -10,5 +10,7 @@ fn main() {
     let inp = device_gpio::set_level(g, 0, 1);
     assert(!inp.ok && inp.rc == 2);
     assert(device_gpio::gpio_diagnostic(inp.rc) == "cannot set level on input-configured GPIO pin");
+    let e1 = device_gpio::set_level(g, 99, 1);
+    assert(!e1.ok && e1.rc == 1);
     print("E2E OK");
 }
