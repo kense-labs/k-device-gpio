@@ -1,4 +1,4 @@
-namespace core;
+namespace device_gpio_core;
 
 import std;
 

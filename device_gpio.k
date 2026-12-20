@@ -1,7 +1,7 @@
 namespace device_gpio;
 
 import std;
-import .internal.core;
+import .internal.device_gpio_core;
 
 struct GpioBank {
     attached: bool   = true,
@@ -23,7 +23,7 @@ fn gpio_diagnostic(rc: i64) -> const u8[:] {
 }
 
 fn set_level(g: GpioBank&, pin: i64, level: i64) -> LevelResult {
-    if !g.attached || !core::pin_valid(pin, g.pins) || (level != 0 && level != 1) {
+    if !g.attached || !device_gpio_core::pin_valid(pin, g.pins) || (level != 0 && level != 1) {
         return LevelResult { ok: false, rc: 1, level: 0 };
     }
     if g.dirs[pin] != 1 {
