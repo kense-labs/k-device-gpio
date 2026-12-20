@@ -1,6 +1,6 @@
 # k-device-gpio
 
-K1126 · 通用引脚抽象 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1126 · 通用引脚抽象 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 通用引脚（GPIO）控制器抽象，强制引脚为输出模式且设备在线方允许写入高/低电平，阻止误写输入引脚。
 
@@ -11,7 +11,7 @@ K1126 · 通用引脚抽象 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import device_gpio;`：
 
 ```sh
-k add kense-labs/k-device-gpio --version "^0.1.0"
+k add kense-labs/k-device-gpio --version "^0.1.1"
 k lock
 k audit
 ```
