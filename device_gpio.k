@@ -27,8 +27,8 @@ fn set_level(g: GpioBank&, pin: i64, level: i64) -> LevelResult {
         return LevelResult { ok: false, rc: 1, level: 0 };
     }
     if g.dirs[pin] != 1 {
-        return LevelResult { ok: false, rc: 2, level: g.levels[pin] };
+        return LevelResult { ok: false, rc: 2, level: g.levels[(pin) & 7] };
     }
-    g.levels[pin] = level;
+    g.levels[(pin) & 7] = level;
     return LevelResult { ok: true, rc: 0, level: level };
 }
